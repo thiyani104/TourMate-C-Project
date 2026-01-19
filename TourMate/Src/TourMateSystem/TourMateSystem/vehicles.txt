@@ -1,0 +1,2 @@
+V102|Nissan Urvan|Van|Booked
+V105|Lancer|car|Available

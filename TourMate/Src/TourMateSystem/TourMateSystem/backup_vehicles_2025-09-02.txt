@@ -1,0 +1,2 @@
+V101|Toyota Corolla|Car|Available
+V102|Nissan Urvan|Van|Booked
